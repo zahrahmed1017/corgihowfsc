@@ -4,7 +4,7 @@ dms:
     registration:
       dx: -0.018968808978845612
       dy: -0.17015721452643331
-      inffn: ../../dm1/dm_1236-2_brian_inf_v1.0_ppact26.fits
+      inffn: ../../dm1/dm_1236-2_brian_inf_v1.0_ppact26_pad86.fits
       nact: 48
       ppact_cx: 21.066830453783048
       ppact_cy: 20.74876969131105
@@ -27,7 +27,7 @@ dms:
     registration:
       dx: 0.37214753696559894
       dy: -1.9304768927777585
-      inffn: ../../dm2/dm_1236-5_brian_inf_v1.0_ppact26.fits
+      inffn: ../../dm2/dm_1236-5_brian_inf_v1.0_ppact26_pad86.fits
       nact: 48
       ppact_cx: 21.048762819420755
       ppact_cy: 20.723897036166861
@@ -59,9 +59,9 @@ sls:
       pdp: 982
       pfn: ../any/subband0/spm_ph_982.fits
     lyot:
-      afn: ../any/lyot_amp.fits
-      pdp: 298.875
-      pfn: ../any/subband0/lyot_ph.fits
+      afn: ../any/lyot_amp_982.fits
+      pdp: 982
+      pfn: ../any/subband0/lyot_ph_982.fits
       tip: 0.0
       tilt: 0.0
     epup:
