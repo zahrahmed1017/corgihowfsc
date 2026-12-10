@@ -22,8 +22,8 @@ sim_settings:
   loop_framework: "corgi-howfsc" # do not modify 
   precomp: "precomp_jacs_always" # options: 'precomp_jacs_always', 'precomp_all_once', 'load_all' (only if defjacpath is not None)
   output_every_iter: true # whether to save the output frames at every iteration (true) or after all iterations are done (false)
-  niter: 3 # number of iterations to run
-  mode: "wfov_mswc_band3d" # options: see models
+  niter: 20 # number of iterations to run
+  mode: "wfov_mswc_band3d_fullres" # options: see models
   dark_hole: "5x5lamD" #"360deg"  # options: see models
   probe_shape: "default" 
 
@@ -65,7 +65,7 @@ models:
     corgi_overrides:
       point_sources:
           - vmag: 2.25
-            position_x_mas: 0.0
+            position_x_mas: 6711.0
             position_y_mas: 0.0
       host_star_enabled: false
 
@@ -113,6 +113,6 @@ models:
       ## vmag = Vega magnitude, position_x_mas/position_y_mas are the dRA and dDEC offsets from the host star in mas
       point_sources:
         - vmag: 2.25
-          position_x_mas: 6500.0
+          position_x_mas: 6711.0
           position_y_mas: 0.0
       host_star_enabled: false
