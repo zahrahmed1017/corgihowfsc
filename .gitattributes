@@ -1,2 +1,2 @@
 *.fits filter=lfs diff=lfs merge=lfs -text
-*.ipynb filter=strip-notebook-output
+sandbox/zja/**/*.ipynb filter=strip-notebook-output
